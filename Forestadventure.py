@@ -34,3 +34,18 @@ if x == "1":
 
 elif x == "2": # You go the advanced path
     print("The advanced path... \n You think you can handle that?")
+    print("You push through thick ferns, branches scratching your arms. the forest gets quiet.")
+    print("after about an hour of tedious hiking, you see a deep ravine, with the bridge completely destroyed.")
+    print("You have 2 choices: (1) You can try to find a way around the ravine, or (2) you can try to jump across the ravine.")
+    x = input("Enter number: ")
+    if x == "1": # You try to find a way around
+        print("you try to to find a way aroun the ravine, and after 30 minutes of gathering, you collect many small trees to make a rudementary bridge to cross the ravine.")
+        print("You cross the ravine, and continue on your hike.")
+    if x == "2": # You try to jump across the ravine
+        print("You try to jump across the ravine, and you barely make it across, but are injured in the process. You have a sprained ankle, and your shoe fell into the ravine.")
+        print("You have 2 choices: (1) you can use the medkit to treat your ankle, or (2) you can continue on the hike with your sprained ankle.")
+        x = input("Enter number: ")
+        if x == "1": # You use the medkit to treat your ankle
+            print("You use the medkit to treat your ankle, and continue on your hike.") # placeholder
+        elif x == "2": # You continue on the hike with your sprained ankle
+            print("You continue on the hike with your sprained ankle, and after a few hours of hiking, you reach a small clearing with a stream. You set up camp for the night.") # placeholder
