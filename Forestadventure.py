@@ -12,13 +12,25 @@ if x == "1":
     if x == "1": # You give the full medkit
         print("You chose to give the full medkit to her. Selfless and kind, she will defenitely appreciate that.")
         print('"The whole thing? Are you sure? You don’t know how long you’ll be out here."')
-        print('"You’re hurt. You need it more than I do right now."')
+        print('"You\'re hurt. You need it more than I do right now."')
         print('"Thank you. Really."')
         print('"I can walk if we take it slow. And since you saved my skin, I’m going to tell you a secret. You saw that large boulder at the east entrance, right? The one with the faint spiral carved into it?"')
         print('"Yeah, I walked right past it. I didn\'t even notice the spiral, Why?"')
         print('"Its a beacon, a seal of a sort. My grandpa was a ranger a long time ago when this place was still in commision. It\'s at the top of the hill, not this one, a one farther, and larger. We have to light it. The forest changes in the night, and not for the good. Many people have come in. None have come out. People change drastically. They go insane."')
         print('"Wait, a beacon? I thought this was just a normal hiking trail, and how do we get there, i didnt bring a full days worth of food with me.    "')
+        print('"It was, but the rangers have long since abandoned the place after the the first person went missing."')
+        print('"If you want to save the place, we have to go to the beacon soon, and it must be before night. Do you want to come with me?"')
+    elif x == "2": # You keep the full medkit to yourself
+        print("You chose to keep the full medkit to yourself. You might need it more than she does right now, and you have a long hike ahead of you.")
+        print('"I\'m sorry, but I can\'t give you my medkit. I might need it later in the hike."')
+        print('"I\'ll manage, I\'ve been through worse, and I have a med kit in my car. I\'ll just have to go back to it."')
+        print('"As you walk forward, you see her go back, and you continue on your hike. You see many more trees, and even a small creek. \n the sun is starting to set, and you need to get back to your car to get a tent or you can go back to your home."')
+        print("You have 2 choices: (1) You can go back to your car and get your tent, or (2) you can go back to your home.")
+        x = input("Enter your choice: ")
+        if x == "1":
+            print("You go back to your car and get your tent. You set up camp for the night.") # placeholder
+        elif x == "2":
+            print("You go back to your home and spend the night there.") # placeholder
 
-    
 elif x == "2": # You go the advanced path
     print("The advanced path... \n You think you can handle that?")
