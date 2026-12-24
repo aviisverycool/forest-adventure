@@ -168,3 +168,4 @@ if x in ("", "1"): #1
             print("You chose to go back to your home.")
             print("As you walk back to your car, you hear the wind rustle loudly through the trees, and you see the sun start to slightly set. you have an uneasy sense, and you start to walk faster. You start to drive home, but you don't see the moon ever rise up. You reach your home, double check your doors are locked, and safely rest. You have a sense of relief, but you still have this uneasy feeling that will follow you.")
             print("You have reached the safe ending. \n\nYou have survived the forest, but you still have this uneasy feeling that will follow you for leaving Mira alone. \n\nYou have reached the end of the game. \n\nThank you for playing!")
+input("\nPress Enter to exit...")

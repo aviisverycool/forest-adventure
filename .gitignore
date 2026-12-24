@@ -1,0 +1,9 @@
+# PyInstaller
+/build/
+/dist/
+/ForestAdventure.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
